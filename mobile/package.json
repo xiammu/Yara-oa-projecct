@@ -1,0 +1,20 @@
+{
+  "name": "yanran-oa-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-app": "3.0.0-3081220231127001",
+    "@dcloudio/uni-cli-shared": "3.0.0-3081220231127001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-3081220231127001",
+    "typescript": "^5.4.0"
+  }
+}
+

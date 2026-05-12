@@ -1,0 +1,40 @@
+[ {
+  "id" : 1,
+  "tenantId" : 1,
+  "username" : "admin",
+  "realName" : "管理员",
+  "password" : "User888",
+  "mobile" : "13800000000",
+  "email" : null,
+  "deptId" : null,
+  "enabled" : true,
+  "deleted" : 0,
+  "createTime" : null,
+  "updateTime" : null
+}, {
+  "id" : 2,
+  "tenantId" : 1,
+  "username" : "demo",
+  "realName" : "演示账号",
+  "password" : "User888",
+  "mobile" : "13900000000",
+  "email" : null,
+  "deptId" : null,
+  "enabled" : true,
+  "deleted" : 0,
+  "createTime" : null,
+  "updateTime" : null
+}, {
+  "id" : 1001,
+  "tenantId" : 1,
+  "username" : "hyr001",
+  "realName" : "何嫣然",
+  "password" : "User888",
+  "mobile" : "15968580872",
+  "email" : null,
+  "deptId" : null,
+  "enabled" : true,
+  "deleted" : 0,
+  "createTime" : null,
+  "updateTime" : null
+} ]
